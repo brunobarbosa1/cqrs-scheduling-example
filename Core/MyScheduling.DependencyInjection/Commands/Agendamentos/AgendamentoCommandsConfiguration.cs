@@ -1,5 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 using MyScheduling.Application.CommandHandlers.Agendamentos;
+using MyScheduling.Application.CommandHandlers.Agendamentos.Interfaces;
 using MyScheduling.Application.Commands.Agendamentos;
 
 namespace MyScheduling.DependencyInjection.Commands.Agendamentos;

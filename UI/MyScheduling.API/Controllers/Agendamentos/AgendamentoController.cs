@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using MyScheduling.Application.Filters.Agendamentos;
-using MyScheduling.Application.CommandHandlers.Agendamentos;
+using MyScheduling.Application.CommandHandlers.Agendamentos.Interfaces;
 using MyScheduling.Application.Commands.Agendamentos;
 using MyScheduling.Application.Queries.Agendamentos;
 

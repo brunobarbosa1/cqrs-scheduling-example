@@ -2,11 +2,11 @@ using MyScheduling.Application.Commands.Agendamentos;
 using MyScheduling.Common.Results;
 using MyScheduling.Presentations.Agendamentos;
 
-namespace MyScheduling.Application.CommandHandlers.Agendamentos;
+namespace MyScheduling.Application.CommandHandlers.Agendamentos.Interfaces;
 
-public interface IAtualizarAgendamentoCommandHandler
+public interface IConcluirAgendamentoCommandHandler
 {
     Task<Result<AgendamentoViewModel>> Handle(
-        AtualizarAgendamentoCommand command,
+        ConcluirAgendamentoCommand command,
         CancellationToken cancellationToken = default);
 }

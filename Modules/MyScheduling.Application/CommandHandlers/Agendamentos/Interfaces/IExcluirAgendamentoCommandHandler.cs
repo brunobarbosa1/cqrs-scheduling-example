@@ -1,7 +1,7 @@
 using MyScheduling.Application.Commands.Agendamentos;
 using MyScheduling.Common.Results;
 
-namespace MyScheduling.Application.CommandHandlers.Agendamentos;
+namespace MyScheduling.Application.CommandHandlers.Agendamentos.Interfaces;
 
 public interface IExcluirAgendamentoCommandHandler
 {

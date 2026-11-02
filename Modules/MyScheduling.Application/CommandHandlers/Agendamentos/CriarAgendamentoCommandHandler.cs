@@ -1,3 +1,4 @@
+using MyScheduling.Application.CommandHandlers.Agendamentos.Interfaces;
 using MyScheduling.Application.Commands.Agendamentos;
 using MyScheduling.Common.Results;
 using MyScheduling.Domain.Entities.Agendamentos;
