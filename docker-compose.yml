@@ -29,6 +29,21 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+      
+  api:
+    build:
+      context: .
+      dockerfile: UI/MyScheduling.API/Dockerfile
+    container_name: myscheduling-api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Production}
+      ConnectionStrings__Postgres: "Host=db;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}"
+    ports:
+      - "${API_PORT:-8080}:8080"    
 
 volumes:
   postgres_data_local:
